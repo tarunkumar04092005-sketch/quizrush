@@ -1,10 +1,9 @@
 {
-  "name": "QuizRush — Daily Brain Challenge",
+  "name": "QuizRush Daily Brain Challenge",
   "short_name": "QuizRush",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0b1020",
-  "theme_color": "#111827",
-  "description": "Quick daily quizzes, streaks and brain challenges.",
-  "icons": []
+  "theme_color": "#10152b"
 }
